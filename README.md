@@ -4,7 +4,7 @@ Companion Jupyter notebooks for the book ***LangGraph from the Ground Up*** by *
 
 Using a single running example — four friends (Ana, Ben, Cara, and Dan) deciding where to eat dinner — the notebooks build a LangGraph agent step by step from shared state to human-in-the-loop review.
 
-The full explanations, mental models, and diagrams are in the book *LangGraph from the Ground Up*. More from the author at [zilhaz.com](https://zilhaz.com).
+The full explanations, mental models, and diagrams are in the book [*LangGraph from the Ground Up*](https://leanpub.com/langgraph-ground-up), which is pay what you want, including free. More from the author at [zilhaz.com](https://zilhaz.com).
 
 ## Chapters
 
