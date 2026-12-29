@@ -1,0 +1,4 @@
+langgraph>=1.2.24
+langchain
+langchain-google-genai
+langgraph-checkpoint-sqlite
